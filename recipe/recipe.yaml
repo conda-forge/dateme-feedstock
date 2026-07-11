@@ -1,5 +1,5 @@
 context:
-  version: "0.1.0"
+  version: "0.2.0"
 
 package:
   name: dateme
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/dateme/dateme-${{ version }}.tar.gz
-  sha256: d0748c012c7fb62fa46f2262fd58123a0436d4e2825fe111546ed1cdb08171e3
+  sha256: 5b6a3e859c806fca7200e758f150fdab8023778aa5906294553bdf4638a97ecd
 
 build:
   number: 0
@@ -50,7 +50,7 @@ requirements:
     - pnpm
     - if: is_abi3
       then:
-      - python-abi3
+        - python-abi3
   run:
     - python
 
